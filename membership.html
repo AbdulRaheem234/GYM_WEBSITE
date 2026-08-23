@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Become a Member | PowerFit Gym</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="icon" type="image/png" href="assets/favicon.png">
+  </head>
+  <body>
+    <!-- Header -->
+    <header>
+      <div class="container header-container">
+        <a href="#" class="logo">Power<span>Fit</span></a>
+        <div class="mobile-menu">
+          <i class="fas fa-bars"></i>
+        </div>
+        <nav>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="trainers.html">Trainers</a></li>
+            <li><a href="testimonials.html">Testimonials</a></li>
+            <li><a href="membership.html">Membership</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <!-- Membership Hero -->
+    <section class="membership-hero">
+      <div class="container">
+        <h1>Start Your Fitness Journey Today</h1>
+        <p>
+          Fill out the form below to become a member and unlock your potential
+        </p>
+      </div>
+    </section>
+
+    <!-- Membership Form Section -->
+    <section class="membership-form-section">
+      <div class="container">
+        <div class="section-title">
+          <h2>Become a Member</h2>
+          <p>Complete the form below to join our fitness community</p>
+        </div>
+
+        <div class="form-container">
+          <form id="membershipForm">
+            <div class="form-row">
+              <div class="form-group">
+                <label for="firstName">First Name *</label>
+                <input
+                  type="text"
+                  id="firstName"
+                  class="form-control"
+                  required
+                />
+              </div>
+              <div class="form-group">
+                <label for="lastName">Last Name *</label>
+                <input
+                  type="text"
+                  id="lastName"
+                  class="form-control"
+                  required
+                />
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="email">Email Address *</label>
+                <input type="email" id="email" class="form-control" required />
+              </div>
+              <div class="form-group">
+                <label for="phone">Phone Number *</label>
+                <input type="tel" id="phone" class="form-control" required />
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="dob">Date of Birth *</label>
+              <input type="date" id="dob" class="form-control" required />
+            </div>
+
+            <div class="form-group">
+              <label>Gender *</label>
+              <div style="display: flex; gap: 20px; margin-top: 10px">
+                <label style="display: flex; align-items: center; gap: 5px">
+                  <input type="radio" name="gender" value="male" required />
+                  Male
+                </label>
+                <label style="display: flex; align-items: center; gap: 5px">
+                  <input type="radio" name="gender" value="female" required />
+                  Female
+                </label>
+                <label style="display: flex; align-items: center; gap: 5px">
+                  <input type="radio" name="gender" value="other" required />
+                  Other
+                </label>
+              </div>
+            </div>
+
+            <div class="membership-plans">
+              <label>Select Membership Plan *</label>
+              <div class="plan-options">
+                <div class="plan-option" data-plan="basic">
+                  <div class="plan-name">Basic</div>
+                  <div class="plan-price">₹1,499<span>/month</span></div>
+                  <div class="plan-features">Gym Access, Basic Equipment</div>
+                </div>
+                <div class="plan-option" data-plan="pro">
+                  <div class="plan-name">Pro</div>
+                  <div class="plan-price">₹2,499<span>/month</span></div>
+                  <div class="plan-features">All Equipment, Group Classes</div>
+                </div>
+                <div class="plan-option" data-plan="elite">
+                  <div class="plan-name">Elite</div>
+                  <div class="plan-price">₹3,999<span>/month</span></div>
+                  <div class="plan-features">
+                    24/7 Access, PT Sessions, Nutrition Plan
+                  </div>
+                </div>
+              </div>
+              <input type="hidden" id="selectedPlan" required />
+            </div>
+
+            <div class="form-group">
+              <label for="goals">Fitness Goals</label>
+              <select id="goals" class="form-control">
+                <option value="">Select your primary goal</option>
+                <option value="weight-loss">Weight Loss</option>
+                <option value="muscle-gain">Muscle Gain</option>
+                <option value="strength">Strength Training</option>
+                <option value="endurance">Endurance</option>
+                <option value="general-fitness">General Fitness</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="message">Additional Information (Optional)</label>
+              <textarea
+                id="message"
+                class="form-control"
+                rows="4"
+                placeholder="Any specific requirements or questions..."
+              ></textarea>
+            </div>
+
+            <div class="checkbox-group">
+              <input type="checkbox" id="terms" required />
+              <label for="terms"
+                >I agree to the <a href="#">Terms and Conditions</a> and
+                <a href="#">Privacy Policy</a> *</label
+              >
+            </div>
+
+            <div class="checkbox-group">
+              <input type="checkbox" id="newsletter" />
+              <label for="newsletter"
+                >I would like to receive fitness tips and special offers via
+                email</label
+              >
+            </div>
+
+            <div class="form-submit">
+              <button type="submit" class="btn submit-btn">
+                Complete Membership
+              </button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- Benefits Section -->
+    <section class="benefits-section">
+      <div class="container">
+        <div class="section-title">
+          <h2>Why Join PowerFit?</h2>
+          <p>Discover the benefits of becoming a member</p>
+        </div>
+
+        <div class="benefits-grid">
+          <div class="benefit-card">
+            <div class="benefit-icon">
+              <i class="fas fa-dumbbell"></i>
+            </div>
+            <h3>Modern Equipment</h3>
+            <p>
+              Access to the latest fitness technology and equipment for optimal
+              results.
+            </p>
+          </div>
+
+          <div class="benefit-card">
+            <div class="benefit-icon">
+              <i class="fas fa-users"></i>
+            </div>
+            <h3>Expert Trainers</h3>
+            <p>
+              Certified professionals to guide and motivate you throughout your
+              journey.
+            </p>
+          </div>
+
+          <div class="benefit-card">
+            <div class="benefit-icon">
+              <i class="fas fa-clock"></i>
+            </div>
+            <h3>Flexible Hours</h3>
+            <p>Open 24/7 to fit your busy schedule and lifestyle.</p>
+          </div>
+
+          <div class="benefit-card">
+            <div class="benefit-icon">
+              <i class="fas fa-award"></i>
+            </div>
+            <h3>Proven Results</h3>
+            <p>
+              Join thousands of members who have achieved their fitness goals.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!--Footer Section-->
+    <footer>
+      <div class="container">
+        <div class="footer-container">
+          <div class="footer-col">
+            <h3>PowerFit</h3>
+            <p>
+              Transform your body and mind with our state-of-the-art facilities
+              and expert trainers.
+            </p>
+            <div class="social-links">
+              <a href="https://www.facebook.com/login/" target="_blank"
+                ><i class="fab fa-facebook-f"></i
+              ></a>
+              <a href="https://x.com/i/flow/login?lang=en" target="_blank"
+                ><i class="fab fa-twitter"></i
+              ></a>
+              <a
+                href="https://www.instagram.com/accounts/login/?hl=en"
+                target="_blank"
+                ><i class="fab fa-instagram"></i
+              ></a>
+              <a href="https://www.youtube.com/" target="_blank"
+                ><i class="fab fa-youtube"></i
+              ></a>
+            </div>
+          </div>
+          <div class="footer-col">
+            <h3>Quick Links</h3>
+            <ul class="footer-links">
+              <li><a href="index.html">Home</a></li>
+              <li><a href="about.html">About Us</a></li>
+              <li><a href="services.">Services</a></li>
+              <li><a href="trainers.html">Trainers</a></li>
+              <li><a href="membership.html">Membership</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h3>Services</h3>
+            <ul class="footer-links">
+              <li><a href="#">Personal Training</a></li>
+              <li><a href="#">Group Classes</a></li>
+              <li><a href="#">Nutrition Planning</a></li>
+              <li><a href="#">Weight Loss Programs</a></li>
+              <li><a href="#">Corporate Wellness</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h3>Newsletter</h3>
+            <p>
+              Subscribe to our newsletter for fitness tips and special offers.
+            </p>
+            <form>
+              <div class="form-group">
+                <input
+                  type="email"
+                  class="form-control"
+                  placeholder="Your Email"
+                  required
+                />
+              </div>
+              <button type="submit" class="btn">Subscribe</button>
+            </form>
+          </div>
+        </div>
+        <div class="copyright">
+          <p>&copy; 2026 PowerFit Gym. All Rights Reserved.</p>
+        </div>
+      </div>
+    </footer>
+    <!-- Confirmation Modal -->
+    <div class="modal" id="confirmationModal">
+      <div class="modal-content">
+        <div class="modal-icon">
+          <i class="fas fa-check-circle"></i>
+        </div>
+        <h2>Thank You!</h2>
+        <p>
+          Your membership application has been received. We will contact you
+          within 24 hours to complete the process.
+        </p>
+        <a href="index.html" class="btn">Back to Home</a>
+      </div>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
